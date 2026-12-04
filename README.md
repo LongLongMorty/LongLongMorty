@@ -33,8 +33,14 @@
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" alt="LongLongMorty's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LongLongMorty&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true&count_private=true&rank_icon=default&cache_seconds=86400" />
-  <img height="165" alt="LongLongMorty's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LongLongMorty&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=cn&cache_seconds=86400" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LongLongMorty&show_icons=true&theme=dark_github&hide_border=true&locale=cn&include_all_commits=true&count_private=true&rank_icon=default&cache_seconds=86400" />
+    <img height="165" alt="LongLongMorty's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=LongLongMorty&show_icons=true&theme=light_github&hide_border=true&locale=cn&include_all_commits=true&count_private=true&rank_icon=default&cache_seconds=86400" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=LongLongMorty&layout=compact&langs_count=8&theme=dark_github&hide_border=true&locale=cn&cache_seconds=86400" />
+    <img height="165" alt="LongLongMorty's top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LongLongMorty&layout=compact&langs_count=8&theme=light_github&hide_border=true&locale=cn&cache_seconds=86400" />
+  </picture>
 </p>
 
 ### 项目
