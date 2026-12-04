@@ -33,7 +33,7 @@
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" alt="LongLongMorty's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LongLongMorty&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true&count_private=true&rank_icon=github&cache_seconds=86400" />
+  <img height="165" alt="LongLongMorty's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LongLongMorty&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true&count_private=true&rank_icon=default&cache_seconds=86400" />
   <img height="165" alt="LongLongMorty's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LongLongMorty&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=cn&cache_seconds=86400" />
 </p>
 
